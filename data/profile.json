@@ -1,0 +1,33 @@
+{
+    "name": "Rofiqul Ula Azmi- Student  Electronic Engineering",
+    "description": "Electronic Engineering student with hands-on experience in electronics, microcontrollers, and automation systems. Eager to apply technical knowledge, collaborate in teams, and contribute to innovative engineering projects.",
+    "profileImage": "images/profile-rofiq.jpg",
+    "email": "rofiqul.43423321.mhs.polines.ac.id",
+    "phone": "+62 (813) 852 10025",
+    "socialMedia": [
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/rfiqazo?igsh=N3RjeGNrdnQxdDF1"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/rofiqaja-6767"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/cv.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+        {"name": "Biomedical Engineering", "icon": "fas fa-heart-pulse", "level": 90},
+        {"name": "Front-end IC Design", "icon": "fas fa-microchip", "level": 70},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 90},
+        {"name": "Hardware Design", "icon": "fas fa-desktop", "level": 90},
+	{"name": "Hardware Programming", "icon": "fas fa-c", "level": 90},
+        {"name": "Web Programming", "icon": "fab fa-js", "level": 85},
+	{"name": "Project Management", "icon": "fas fa-list-check", "level": 95},
+	{"name": "Academic Writing", "icon": "fas fa-pen", "level": 90},
+	{"name": "Foreign Languages", "icon": "fas fa-language", "level": 85}
+    ]
+}
